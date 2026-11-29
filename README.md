@@ -28,9 +28,10 @@ Open `index.html` in a browser. Images, navigation, FAQs, and the saved versione
 - Bionic Commando HD v1.0.0
 - Holy Diver HD v1.0.1
 - Jaws HD v1.0.0
+- Karnov HD v1.0.0
 - Top Gun HD v1.0.1
 
-The Bionic Commando installer was verified against the published v1.0.0 release on November 24, 2026. The other four release listings were verified on November 11, 2026. The site links to the complete release history for every game.
+The Karnov installer was verified against the published v1.0.0 release on November 28, 2026. The Bionic Commando installer was verified against the published v1.0.0 release on November 24, 2026. The other four release listings were verified on November 11, 2026. The site links to the complete release history for every game.
 
 ## Maintaining downloads
 
@@ -40,7 +41,7 @@ To add a game, copy a game-card article, give it a unique id and data-repo, upda
 
 ## Screenshot provenance
 
-The Bionic Commando comparison uses matched original and v1.0.0 gameplay captures from the Area 11 furnace recording in MesenCE 2.2.1. The other comparison images come from the public project repositories, with thumbnails cropped from their original and HD panels.
+The Karnov comparison shows frame 6480 of the Level 3 first-route recording in MesenCE 2.2.1, captured with original graphics and the v1.0.0 pack. Both panels use the pack’s visible play area. The Bionic Commando comparison uses matched original and v1.0.0 gameplay captures from the Area 11 furnace recording in MesenCE 2.2.1. The other comparison images come from the public project repositories, with thumbnails cropped from their original and HD panels.
 
 - `bad-dudes-hd/docs/images/before-after-street.png`
 - `holy-diver-hd/docs/images/Holy_Diver_HD_Before_After_01_Gothic_Chapel.png`
